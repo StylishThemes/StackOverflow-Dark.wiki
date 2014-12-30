@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 2.5.8 (12/30/2014)
+
+* Fix footer styling
+* Fix tab styling
+* Review: darken panels.
+
 #### Version 2.5.7 (10/2/2014)
 
 * Fix broken links after renaming repository from "Stackoverflow-Dark" to "StackOverflow-Dark" (capital "O")
