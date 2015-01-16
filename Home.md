@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.6.0 (1/15/2015)
+
+* Lots of updates - Stackoverflow changed their template.
+
 #### Version 2.5.8 (12/30/2014)
 
 * Fix footer styling
