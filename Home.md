@@ -1,18 +1,28 @@
 ## Change Log
 
+#### Version 2.6.2 (2/26/2015)
+
+* Search results: fix style of answer votes.
+* Hide annoying "Answer similar questions" banner.
+
+#### Version 2.6.1 (1/16/2015)
+
+* Add StackOverflow meta svg source logo.
+* Make unread inbox & announcement messages more obvious.
+
 #### Version 2.6.0 (1/15/2015)
 
-* Lots of updates - Stackoverflow changed their template.
+* Lots of updates - StackOverflow changed their template.
 
 #### Version 2.5.8 (12/30/2014)
 
-* Fix footer styling
-* Fix tab styling
+* Fix footer styling.
+* Fix tab styling.
 * Review: darken panels.
 
 #### Version 2.5.7 (10/2/2014)
 
-* Fix broken links after renaming repository from "Stackoverflow-Dark" to "StackOverflow-Dark" (capital "O")
+* Fix broken links after renaming repository from "Stackoverflow-Dark" to "StackOverflow-Dark" (capital "O").
 * Accepted answer green styling matches again.
 
 #### Version 2.5.6 (9/14/2014)
