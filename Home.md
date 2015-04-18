@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.7.0 (4/18/2015)
+
+* Lots of updates - StackOverflow changed their template.
+
 #### Version 2.6.2 (2/26/2015)
 
 * Search results: fix style of answer votes.
