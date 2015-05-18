@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.7.2 (5/18/2015)
+
+* Add styling to prev/next question arrows.
+
 #### Version 2.7.1 (4/19/2015)
 
 * More color tweaks for new template.
