@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.7.3 (5/21/2015)
+
+* Change accepted answer code block background color. Thanks [tophf](https://github.com/tophf)!
+
 #### Version 2.7.2 (5/18/2015)
 
 * Add styling to prev/next question arrows.
