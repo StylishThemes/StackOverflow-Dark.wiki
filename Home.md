@@ -1,5 +1,20 @@
 ## Change Log
 
+#### Version 2.8.0 (8/1/2015)
+
+* Move `selogos` & `secss` folders into a `resource` folder.
+* Add modified site logos for serverfault, stackapps, stackexchange & superuser.
+* Add support for StackExchange & associated sites:
+  * Not all sites have been throughly tested, so please [report any issues](https://github.com/StylishThemes/StackOverflow-Dark/issues).
+  * Currently the following sites are not supported:
+    * Area51 (http://area51.stackexchange.com/)
+    * Gaming (http://gaming.stackexchange.com/)
+    * Role Playing Games ( http://rpg.stackexchange.com/ )
+  * Fixes [issue #10](https://github.com/StylishThemes/StackOverflow-Dark/issues/10).
+* Add grunt build process & new options:
+  * Choose a syntax highlighting theme (see readme for a list). Fixes [issue #13](https://github.com/StylishThemes/StackOverflow-Dark/issues/13)
+  * Choose a default code font.
+
 #### Version 2.7.3 (5/21/2015)
 
 * Change accepted answer code block background color. Thanks [tophf](https://github.com/tophf)!
