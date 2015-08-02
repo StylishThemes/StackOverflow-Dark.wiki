@@ -1,5 +1,22 @@
 ## Change Log
 
+#### Version 2.8.3 (8/2/2015)
+
+* Logo tweaks:
+  * Stop header logo background image repeat.
+  * Add updated stackoverflow logo & remove background-size contain.
+
+#### Version 2.8.2 (8/2/2015)
+
+* Moved screenshots into subfolder; add wiki subfolder.
+* Optimize images/svg.
+* Multiple site fixes
+  * Switch to using hosted images instead of base64 encoded images. GitHub serves gh-pages on a CDN, so hopefully it won't cause any issues.
+  * Add logo for ja, pt & ru stackoverflow sites.
+  * Cleaned up logos for dba.stackexchange & mathoverflow sites.
+  * Inverted header images for academia, dba, electronics & tex stackexchange sites.
+  * See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14) for an updated list.
+
 #### Version 2.8.1 (8/1/2015)
 
 * Fix `@-moz-document regexp` not using double escaping
