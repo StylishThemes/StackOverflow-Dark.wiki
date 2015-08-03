@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 2.8.4 (8/3/2015)
+
+* Add section to darken images using css filters. Fixes [issue #15](https://github.com/StylishThemes/StackOverflow-Dark/issues/15).
+* StackExchange login page: Darken panels & fix logo. Fixes [issue #16](https://github.com/StylishThemes/StackOverflow-Dark/issues/16).
+* Rearrange sections & move site logos to bottom.
+
 #### Version 2.8.3 (8/2/2015)
 
 * Logo tweaks:
