@@ -1,5 +1,32 @@
 ## Change Log
 
+#### Version 2.8.5 (8/5/2015)
+
+* Fix tags page input focus color.
+* Make question header & footer background transparent.
+* Site specific updates:
+  * Andriod
+  * Apple
+  * Database admin
+  * Drupal
+  * Electronics
+  * Geographic Information Systems (GIS)
+  * Graphic Design
+  * Mathematica
+  * Movies
+  * Photography
+  * Programmers: Modified logo.
+  * Salesforce
+  * Scifi
+  * Security
+  * Serverfault
+  * Sharepoint
+  * StackExchange Blog & chat
+  * TEX
+  * UX
+  * Unix/Linux
+  * Wordpress
+
 #### Version 2.8.4 (8/3/2015)
 
 * Add section to darken images using css filters. Fixes [issue #15](https://github.com/StylishThemes/StackOverflow-Dark/issues/15).
