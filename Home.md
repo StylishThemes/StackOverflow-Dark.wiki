@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 2.8.7 (10/1/2015)
+
+* Update Meta Stackoverflow logo.
+* Prevent Stackoverflow logo from overriding meta, chat, ja, pt & ru logos.
+* Meta Stackoverflow: fix featured box links.
+* Visited hyperlink color modification. See [issue #18](https://github.com/StylishThemes/StackOverflow-Dark/issues/18).
+
+#### Version 2.8.6 (10/1/2015)
+
+* Activity: darken new priviledge card.
+* Graphic Design: remove white background from profile page. Fixes [issue #17](https://github.com/StylishThemes/StackOverflow-Dark/issues/17).
+
 #### Version 2.8.5 (8/5/2015)
 
 * Fix tags page input focus color.
