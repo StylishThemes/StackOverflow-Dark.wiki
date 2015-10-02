@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.8.8 (10/2/2015)
+
+* Grunt: fix replacing of visited-color. See [issue #18](https://github.com/StylishThemes/StackOverflow-Dark/issues/18).
+* Chat-Stackoverflow: fix logo.
+
 #### Version 2.8.7 (10/1/2015)
 
 * Update Meta Stackoverflow logo.
