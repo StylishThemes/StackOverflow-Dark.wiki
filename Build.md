@@ -9,13 +9,14 @@
 
     ```js
     {
-      'theme'    : 'desert',
-      'color'    : '#4183C4',
-      'font'     : 'Menlo',
-      'image'    : 'url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)',
-      'tiled'    : true,
-      'attach'   : 'scroll',
-      'webkit'   : false
+      "theme"   : "desert",
+      "color"   : "#4183C4",
+      "visited" : "#ff32a0",
+      "font"    : "Menlo",
+      "image"   : "url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)",
+      "tiled"   : true,
+      "attach"  : "scroll",
+      "webkit"  : false
     }
     ```
 
@@ -36,8 +37,12 @@
 
 #### color
 * Add your desired base color.
-* This value can any value css color (hex, rgb, or hsl).
+* This can be any css color value (hex, rgb, rgba, or hsl).
 * Any non-alphanumeric characters will be replaced when added to the build file name.
+
+#### visited
+* Add your desired visited link color.
+* This can be any css color value (hex, rgb, rgba, or hsl).
 
 #### font
 * Add your desired monospaced font for code, spaces are allowed.
