@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.8.9 (10/12/2015)
+
+* StackExchange: darken newsletters & blog containers. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.8.8 (10/2/2015)
 
 * Grunt: fix replacing of visited-color. See [issue #18](https://github.com/StylishThemes/StackOverflow-Dark/issues/18).
