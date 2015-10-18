@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.8.10 (10/18/2015)
+
+* Remove "Love this site?" background. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.8.9 (10/12/2015)
 
 * StackExchange: darken newsletters & blog containers. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
