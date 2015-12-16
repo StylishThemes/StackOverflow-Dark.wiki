@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 2.8.11 (12/15/2015)
+
+* Clean up CodeReview backgrounds. Fixes [issue #20](https://github.com/StylishThemes/StackOverflow-Dark/issues/20).
+* Add askubuntu.com support. Fixes [issue #19](https://github.com/StylishThemes/StackOverflow-Dark/issues/19).
+* Give side bar ads a transparent background.
+
 #### Version 2.8.10 (10/18/2015)
 
 * Remove "Love this site?" background. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
