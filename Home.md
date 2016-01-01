@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.8.12 (1/1/2016)
+
+* Add askubuntu to `@-moz-document`.
+* Add styles for new tabs. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.8.11 (12/15/2015)
 
 * Clean up CodeReview backgrounds. Fixes [issue #20](https://github.com/StylishThemes/StackOverflow-Dark/issues/20).
