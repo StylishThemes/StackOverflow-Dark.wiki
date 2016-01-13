@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.9.0 (1/13/2016)
+
+* Themes: normalize line-height. Remove font-size & border-radius. Fixes [issue #22](https://github.com/StylishThemes/StackOverflow-Dark/issues/22).
+* Fix new tab dropdown styling. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.8.12 (1/1/2016)
 
 * Add askubuntu to `@-moz-document`.
