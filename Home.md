@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.1 (1/18/2016)
+
+* English.Stackexchange: Remove background image from asker card. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.9.0 (1/13/2016)
 
 * Themes: normalize line-height. Remove font-size & border-radius. Fixes [issue #22](https://github.com/StylishThemes/StackOverflow-Dark/issues/22).
