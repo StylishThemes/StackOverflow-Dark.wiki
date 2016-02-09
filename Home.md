@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.2 (2/9/2016)
+
+* Fix markdown diff style.
+
 #### Version 2.9.1 (1/18/2016)
 
 * English.Stackexchange: Remove background image from asker card. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
