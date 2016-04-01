@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.9.3 (4/1/2016)
+
+* Themes: Fix Doxy color.
+* Chat bubble: Add style. Fixes [issue #24](https://github.com/StylishThemes/StackOverflow-Dark/issues/24).
+
 #### Version 2.9.2 (2/9/2016)
 
 * Fix markdown diff style.
