@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.9.4 (4/13/2016)
+
+* Add support for docs-beta.stackexchange.com.
+* Reformat: switch from 1 to 2 space indention.
+
 #### Version 2.9.3 (4/1/2016)
 
 * Themes: Fix Doxy color.
