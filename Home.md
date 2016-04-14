@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.9.5 (4/14/2016)
+
+* Docs-beta: more tweaks.
+* Themes: remove prettyprint border & reformat.
+
 #### Version 2.9.4 (4/13/2016)
 
 * Add support for docs-beta.stackexchange.com.
