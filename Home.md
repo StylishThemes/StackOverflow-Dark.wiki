@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.6 (4/15/2016)
+
+* Global: Add a default code text color.
+
 #### Version 2.9.5 (4/14/2016)
 
 * Docs-beta: more tweaks.
