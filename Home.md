@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 2.9.8 (4/26/2016)
+
+* Tags:
+  * Fix moderator tag specificity.
+  * Fix tag line height.
+  * Remove border from non-required tags.
+* Add ru.meta.stackoverflow.com. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.9.7 (4/20/2016)
 
 * Make header & footer partially opaque.
