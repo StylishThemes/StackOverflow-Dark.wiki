@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 2.9.12 (5/6/2016)
+
+* Review: Add missing styles to first-posts/stats page. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+* Tabs:
+  * Fix padding.
+  * Darken current tab indicator.
+
 #### Version 2.9.11 (4/26/2016)
 
 * Global: Fix domain regex - breaking all sites :(
