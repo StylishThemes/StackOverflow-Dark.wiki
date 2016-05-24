@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.13 (5/23/2016)
+
+* Tweak tabs & tags autocomplete. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 #### Version 2.9.12 (5/6/2016)
 
 * Review: Add missing styles to first-posts/stats page. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
