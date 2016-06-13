@@ -1,4 +1,4 @@
-To install the StackOverflow-Dark style, you will first need the Stylish browser extension/addon. It is available for:
+To install the Stack Overflow-Dark style, you will first need the Stylish browser extension/addon. It is available for:
 
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 * [Chrome](https://chrome.google.com/extensions/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)
@@ -12,10 +12,10 @@ The style can usually be installed automatically from userstyles.org, with Safar
 
 ![selections](http://stylishthemes.github.io/StackOverflow-Dark/images/wiki/userstyles-options.png)
 
-* Go to https://userstyles.org/styles/35345/ to find the StackOverflow-Dark style.
+* Go to https://userstyles.org/styles/35345/ to find the Stack Overflow-Dark style.
 * To the right of the screenshot, make your desired selections:
   * Select a syntax highlighting theme. You can [preview some of the styles here](http://jmblog.github.io/color-themes-for-google-code-prettify/) (dark styles only).
-  * Pick a base color scheme. Essentially all the links and highlighted panels on StackOverflow will use this selected color.
+  * Pick a base color scheme. Essentially all the links and highlighted panels on Stack Overflow will use this selected color.
   * Choose to include a background image
     * Use the default (this adds a base64 encoded image).
     * Provide a link to your own. Please see the [[Image]] wiki page for more details on how to do this to get around the Content Security Policy.
@@ -41,7 +41,7 @@ The style can usually be installed automatically from userstyles.org, with Safar
   * It installs the style directly from userstyles.org (using default settings).
   * Enter `https://userstyles.org/styles/35345/stackoverflow-dark`.
 * Or, use the "Write New Style" button to open a new window:
-  * Name the Style, "Stackoverflow-Dark" or whatever you desire.
+  * Name the Style, "StackOverflow-Dark" or whatever you desire.
   * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
   * Check for Errors, Preview or Save.
   * Finally, open your favorite StackExchange site and enjoy happy retinas!
@@ -56,13 +56,13 @@ The style can usually be installed automatically from userstyles.org, with Safar
       @-moz-document regexp("^https?://((gist|guides|help|status|developer)\.)?github\.com((?!generated_pages\/preview).)*$"), domain("render.githubusercontent.com") {
       ```
 
-  * This will leave the comment at the top `/*! Stackoverflow Dark Theme...` of the style.
+  * This will leave the comment at the top `/*! Stack Overflow Dark Theme...` of the style.
   * Now remove the closing bracket `}` from the end of the file.
 * In the browser, open the User Styles option page.
   * Click on the Stylish icon, then choose "Manage installed styles".
   * Or, open the browser options, find the Extensions page ("More Tools" &gt; "Extensions" in Chrome) and choose Stylish options.
 * Click on the "Write new style" button:
-  * Name the Style, "Stackoverflow-Dark" or whatever you desire.
+  * Name the Style, "StackOverflow-Dark" or whatever you desire.
   * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space next to the Style Name.
   * Now you'll need to update the "Applies to" section:
     * Select "URLs matching the regexp", then enter the following into the input next to it.
