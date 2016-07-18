@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.16 (7/18/2016)
+
+* Documentation: beta site moved to SO; tweak styles.
+
 #### Version 2.9.15 (6/30/2016)
 
 * Adjust pt & ru SO logo dimensions. Fixes [issue #28](https://github.com/StylishThemes/StackOverflow-Dark/issues/28).
