@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.17 (7/22/2016)
+
+* Documentation: add split side panel styling.
+
 #### Version 2.9.16 (7/18/2016)
 
 * Documentation: beta site moved to SO; tweak styles.
