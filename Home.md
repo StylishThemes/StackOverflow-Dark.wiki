@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.18 (7/22/2016)
+
+* Documentation: Lots of tweaks & use regex to target url.
+
 #### Version 2.9.17 (7/22/2016)
 
 * Documentation: add split side panel styling.
