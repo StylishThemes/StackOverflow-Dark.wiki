@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 2.9.20 (7/24/2016)
+
+* Chat: add referenced tags.
+
 #### Version 2.9.19 (7/22/2016)
 
 * Documentation: Fix url regex.
