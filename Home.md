@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.9.21 (8/10/2016)
+
+* Update to chat. See [pull #31](https://github.com/StylishThemes/StackOverflow-Dark/pull/31); thanks [@9redhat](https://github.com/9redhat)!
+* Documentation: Editing-help, fix hover.
+
 #### Version 2.9.20 (7/24/2016)
 
 * Chat: add referenced tags.
