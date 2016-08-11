@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 2.9.22 (8/11/2016)
+
+* Readme: Update last version.
+* Add blue name to moderator users. See [pull #32](https://github.com/StylishThemes/StackOverflow-Dark/pull/32); thanks [@9redhat](https://github.com/9redhat)!
+
 #### Version 2.9.21 (8/10/2016)
 
 * Update to chat. See [pull #31](https://github.com/StylishThemes/StackOverflow-Dark/pull/31); thanks [@9redhat](https://github.com/9redhat)!
