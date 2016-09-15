@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.9.24 (9/15/2016)
+
+* Global: Fix tab styling.
+* Themes: Fix desert theme not styling code blocks. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 ### Version 2.9.23 (8/19/2016)
 
 * Meta-superuser logo added.
