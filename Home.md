@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.28 (12/30/2016)
+
+* Darken account recovery message box. See [issue #36](https://github.com/StylishThemes/StackOverflow-Dark/issues/36).
+
 ### Version 2.9.27 (12/12/2016)
 
 * Fix top bar background.
