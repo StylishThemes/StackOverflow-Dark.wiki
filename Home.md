@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.30 (1/3/2017)
+
+* Darken Footer &amp; remove a background image on meta.stackexchange.com.
+
 ### Versions 2.9.28 & 2.9.29 (12/30/2016)
 
 * Darken account recovery message box. See [issue #36](https://github.com/StylishThemes/StackOverflow-Dark/issues/36).
