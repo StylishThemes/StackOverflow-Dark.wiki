@@ -1,5 +1,13 @@
 ## Change Log
 
+### Version 2.9.31 (1/7/2017)
+
+* Style "Insert a link" popup.
+* Hide Meta StackExchange header text.
+* Darken Winter Bash popup.
+* Darken Impact card horizontal line.
+* Fixes [issue #39](https://github.com/StylishThemes/StackOverflow-Dark/issues/39).
+
 ### Version 2.9.30 (1/3/2017)
 
 * Darken Footer &amp; remove a background image on meta.stackexchange.com.
