@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.32 (1/8/2017)
+
+* Add style to SE newsletters page. See [issue #36](https://github.com/StylishThemes/StackOverflow-Dark/issues/36#issuecomment-271138803).
+
 ### Version 2.9.31 (1/7/2017)
 
 * Style "Insert a link" popup.
