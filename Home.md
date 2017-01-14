@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.34 (1/13/2017)
+
+* Update & rename "programmers" to "softwareengineering" stackexchange site. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+
 ### Version 2.9.32 & 2.9.33 (1/8/2017)
 
 * Add style to SE newsletters page. See [issue #36](https://github.com/StylishThemes/StackOverflow-Dark/issues/36#issuecomment-271138803).
