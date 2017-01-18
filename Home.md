@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.35 (1/17/2017)
+
+* Add support for rpg.stackexchange.com. Fixes [issue #40](https://github.com/StylishThemes/StackOverflow-Dark/issues/40).
+
 ### Version 2.9.34 (1/13/2017)
 
 * Update & rename "programmers" to "softwareengineering" stackexchange site. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
