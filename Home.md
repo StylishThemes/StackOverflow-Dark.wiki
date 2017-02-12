@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.9.37 (2/12/2017)
+
+* Documentation: Darken proposed changes
+* Meta: Add AUTHORS file
+
 ### Version 2.9.36 (2/2/2017)
 
 * Use https urls. Fixes [issue #41](https://github.com/StylishThemes/StackOverflow-Dark/issues/41).
