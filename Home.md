@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.38 (2/13/2017)
+
+* Global: Fix messages box.
+
 ### Version 2.9.37 (2/12/2017)
 
 * Documentation: Darken proposed changes
