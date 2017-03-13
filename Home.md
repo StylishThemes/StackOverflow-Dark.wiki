@@ -1,5 +1,11 @@
 ## Change Log
 
+### Version 2.9.42 (3/12/2017)
+
+* Global:
+  * Fix editor icons.
+  * Remove background from "ask your own question" link.
+
 ### Version 2.9.39 - 2.9.41 (2/14/2017)
 
 * Global: Change default background to match GitHub-Dark. Fixes [issue #42](https://github.com/StylishThemes/StackOverflow-Dark/issues/42).
