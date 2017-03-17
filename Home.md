@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.44 (3/16/2017)
+
+* SO: Darken code snippet popup.
+
 ### Version 2.9.42 - 2.9.43 (3/12/2017)
 
 * Global:
