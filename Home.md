@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.9.45 (3/23/2017)
+
+* Chat: Remove background image from input. Fixes [issue #46](https://github.com/StylishThemes/StackOverflow-Dark/issues/46).
+
 ### Version 2.9.44 (3/16/2017)
 
 * SO: Darken code snippet popup.
