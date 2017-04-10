@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.9.46 (4/10/2017)
+
+* Global: Hide space occupying empty div; seen when ads are blocked.
+* SO: Fix accepted answer pre background.
+
 ### Version 2.9.45 (3/23/2017)
 
 * Chat: Remove background image from input. Fixes [issue #46](https://github.com/StylishThemes/StackOverflow-Dark/issues/46).
