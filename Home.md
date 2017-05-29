@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.9.47 (5/29/2017)
+
+* Remove header inversion from academia, dba & electronics. Fixes [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
+* Database: Fix logo
+
 ### Version 2.9.46 (4/10/2017)
 
 * Global: Hide space occupying empty div; seen when ads are blocked.
