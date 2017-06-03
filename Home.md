@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.9.48 (6/3/2017)
+
+* SO: Style goal tracking tooltip. Fixes [issue #47](https://github.com/StylishThemes/StackOverflow-Dark/issues/47).
+* Database: Fix logo color.
+
 ### Version 2.9.47 (5/29/2017)
 
 * Remove header inversion from academia, dba & electronics. Fixes [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
