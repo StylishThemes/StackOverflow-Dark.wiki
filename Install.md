@@ -1,4 +1,11 @@
-To install the Stack Overflow-Dark style, you will first need the Stylish browser extension/addon. It is available for:
+To install the Stack Overflow-Dark style, you will first need the Stylus or Stylish browser extension/addon:
+
+## Stylus (recommended)
+
+* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)
+* [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
+
+## Stylish
 
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 * [Chrome](https://chrome.google.com/extensions/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)
@@ -13,7 +20,7 @@ The style can usually be installed automatically from userstyles.org, with Safar
 ![selections](http://stylishthemes.github.io/StackOverflow-Dark/images/wiki/userstyles-options.png)
 
 * Go to https://userstyles.org/styles/35345/ to find the Stack Overflow-Dark style.
-* To the right of the screenshot, make your desired selections:
+* Below the description, click on the "Advanced Style Settings" button to reveal the settings and make your desired customizations:
   * Select a syntax highlighting theme. You can [preview some of the styles here](http://jmblog.github.io/color-themes-for-google-code-prettify/) (dark styles only).
   * Pick a base color scheme. Essentially all the links and highlighted panels on Stack Overflow will use this selected color.
   * Choose to include a background image
@@ -24,7 +31,7 @@ The style can usually be installed automatically from userstyles.org, with Safar
     * Tiled, or to fit the window (uses `background: cover`).
     * Attachment: fix or scrolled.
   * Pick a code tab size to be applied to all pre code blocks (only seen if tabs are used).
-* Click the "Install with Stylish" button.
+* Click the "Install Style" button below the screenshot.
 
 ## Manual installation
 
