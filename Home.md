@@ -1,6 +1,20 @@
 ## Change Log
 
-### Version 2.10.0 - 2.10.1 (6/5/2017)
+### Version 2.10.2 (2017-06-07)
+
+* SO:
+  * Fix many GUI elements being underlined. Fixes [issue #63](https://github.com/StylishThemes/StackOverflow-Dark/issues/63).
+  * Fix dots having a border around them in the user tab. Fixes [issue #66](https://github.com/StylishThemes/StackOverflow-Dark/issues/66).
+  * Darken profile settings buttons. Fixes [issue #64](https://github.com/StylishThemes/StackOverflow-Dark/issues/64).
+  * Style developer story elements. See [issue #65](https://github.com/StylishThemes/StackOverflow-Dark/issues/65).
+  * Darken user card hover. Fixes [issue #67](https://github.com/StylishThemes/StackOverflow-Dark/issues/67).
+* Portuguese Language:
+  * Also apply the styling fixes to the main site.
+* Meta:
+  * Start using ISO 8601 format. Fixes [issue #68](https://github.com/StylishThemes/StackOverflow-Dark/issues/68).
+  * Remove grunt watch method. Fixes [issue #69](https://github.com/StylishThemes/StackOverflow-Dark/issues/69).
+
+### Version 2.10.0 - 2.10.1 (2017-06-05)
 
 * SO:
   * visited tags retain white text. Fixes [issue #57](https://github.com/StylishThemes/StackOverflow-Dark/issues/57).
@@ -36,7 +50,7 @@
   * Add Stylus Firefox addon link.
   * Update wiki install page instructions. Fixes [issue #61](https://github.com/StylishThemes/StackOverflow-Dark/issues/61).
 
-### Version 2.9.51 (6/4/2017)
+### Version 2.9.51 (2017-06-04)
 
 * SO:
   * Style review decision buttons. Fixes [issue #50](https://github.com/StylishThemes/StackOverflow-Dark/issues/50).
