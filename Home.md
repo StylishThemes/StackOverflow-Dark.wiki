@@ -61,7 +61,7 @@
   * Fix version lables on editing-help page. Fixes [issue #55](https://github.com/StylishThemes/StackOverflow-Dark/issues/55).
   * More background flash on TOC select. Fixes [issue #56](https://github.com/StylishThemes/StackOverflow-Dark/issues/56).
 
-### Version 2.9.48 - 2.9.50 (6/3/2017)
+### Version 2.9.48 - 2.9.50 (2017-06-03)
 
 * SO:
   * Style goal tracking tooltip. Fixes [issue #47](https://github.com/StylishThemes/StackOverflow-Dark/issues/47).
@@ -70,25 +70,25 @@
 * Database: Fix logo color.
 * Documentation: fix url protocol
 
-### Version 2.9.47 (5/29/2017)
+### Version 2.9.47 (2017-05-29)
 
 * Remove header inversion from academia, dba & electronics. Fixes [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 * Database: Fix logo
 
-### Version 2.9.46 (4/10/2017)
+### Version 2.9.46 (2017-04-10)
 
 * Global: Hide space occupying empty div; seen when ads are blocked.
 * SO: Fix accepted answer pre background.
 
-### Version 2.9.45 (3/23/2017)
+### Version 2.9.45 (2017-03-23)
 
 * Chat: Remove background image from input. Fixes [issue #46](https://github.com/StylishThemes/StackOverflow-Dark/issues/46).
 
-### Version 2.9.44 (3/16/2017)
+### Version 2.9.44 (2017-03-16)
 
 * SO: Darken code snippet popup.
 
-### Version 2.9.42 - 2.9.43 (3/12/2017)
+### Version 2.9.42 - 2.9.43 (2017-03-12)
 
 * Global:
   * Fix editor icons.
@@ -97,7 +97,7 @@
 * SO:
   * Change header icon. Fixes [issue #45](https://github.com/StylishThemes/StackOverflow-Dark/issues/45).
 
-### Version 2.9.39 - 2.9.41 (2/14/2017)
+### Version 2.9.39 - 2.9.41 (2017-02-14)
 
 * Global: Change default background to match GitHub-Dark. Fixes [issue #42](https://github.com/StylishThemes/StackOverflow-Dark/issues/42).
 * SO:
@@ -105,35 +105,35 @@
   * Fix bounty tab & question button style.
   * Fix visited ask question button text.
 
-### Version 2.9.38 (2/13/2017)
+### Version 2.9.38 (2017-02-13)
 
 * Global: Fix messages box.
 
-### Version 2.9.37 (2/12/2017)
+### Version 2.9.37 (2017-02-12)
 
 * Documentation: Darken proposed changes
 * Meta: Add AUTHORS file
 
-### Version 2.9.36 (2/2/2017)
+### Version 2.9.36 (2017-02-02)
 
 * Use https urls. Fixes [issue #41](https://github.com/StylishThemes/StackOverflow-Dark/issues/41).
 
-### Version 2.9.35 (1/17/2017)
+### Version 2.9.35 (2017-01-17)
 
 * Add support for rpg.stackexchange.com. Fixes [issue #40](https://github.com/StylishThemes/StackOverflow-Dark/issues/40).
 
-### Version 2.9.34 (1/13/2017)
+### Version 2.9.34 (2017-01-13)
 
 * Update & rename "programmers" to "softwareengineering" stackexchange site. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.9.32 & 2.9.33 (1/8/2017)
+### Version 2.9.32 & 2.9.33 (2017-01-08)
 
 * Add style to SE newsletters page. See [issue #36](https://github.com/StylishThemes/StackOverflow-Dark/issues/36#issuecomment-271138803).
 * Skeptics: Add logo & fix styling.
 * Travel: Fix styling.
 * Wordpress: Fix header logo & background.
 
-### Version 2.9.31 (1/7/2017)
+### Version 2.9.31 (2017-01-07)
 
 * Style "Insert a link" popup.
 * Hide Meta StackExchange header text.
@@ -141,7 +141,7 @@
 * Darken Impact card horizontal line.
 * Fixes [issue #39](https://github.com/StylishThemes/StackOverflow-Dark/issues/39).
 
-### Version 2.9.30 (1/3/2017)
+### Version 2.9.30 (2017-01-03)
 
 * Darken Footer &amp; remove a background image on meta.stackexchange.com.
 
@@ -150,98 +150,98 @@
 * Darken account recovery message box. See [issue #36](https://github.com/StylishThemes/StackOverflow-Dark/issues/36).
 * Style jobs & companies pages. See [issue #38](https://github.com/StylishThemes/StackOverflow-Dark/issues/36).
 
-### Version 2.9.27 (12/12/2016)
+### Version 2.9.27 (2016-12-12)
 
 * Fix top bar background.
 * Fix current community menu item hover.
 
-### Version 2.9.26 (12/12/2016)
+### Version 2.9.26 (2016-12-12)
 
 * Fixed new topbar header & login white herobox; see [pull #37](https://github.com/StylishThemes/StackOverflow-Dark/pull/37); thanks [@Zeeex](https://github.com/Zeeex)!
 
-### Version 2.9.25 (12/1/2016)
+### Version 2.9.25 (2016-12-01)
 
 * Meta: Fix regex to ignore Google. See https://forum.userstyles.org/discussion/51784/x
 * Restore upvote count color. See https://forum.userstyles.org/discussion/51845/x
 
-### Version 2.9.24 (9/15/2016)
+### Version 2.9.24 (2016-09-15)
 
 * Global: Fix tab styling.
 * Themes: Fix desert theme not styling code blocks. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.9.23 (8/19/2016)
+### Version 2.9.23 (2016-08-19)
 
 * Meta-superuser logo added.
 * SO:
   * Fix tab issues. Closes [issue #33](https://github.com/StylishThemes/StackOverflow-Dark/issues/33).
   * Restore tag font-size. Closes [issue #34](https://github.com/StylishThemes/StackOverflow-Dark/issues/34).
 
-### Version 2.9.22 (8/11/2016)
+### Version 2.9.22 (2016-08-11)
 
 * Readme: Update last version.
 * Add blue name to moderator users. See [pull #32](https://github.com/StylishThemes/StackOverflow-Dark/pull/32); thanks [@9redhat](https://github.com/9redhat)!
 
-### Version 2.9.21 (8/10/2016)
+### Version 2.9.21 (2016-08-10)
 
 * Update to chat. See [pull #31](https://github.com/StylishThemes/StackOverflow-Dark/pull/31); thanks [@9redhat](https://github.com/9redhat)!
 * Documentation: Editing-help, fix hover.
 
-### Version 2.9.20 (7/24/2016)
+### Version 2.9.20 (2016-07-24)
 
 * Chat: add referenced tags.
 
-### Version 2.9.19 (7/22/2016)
+### Version 2.9.19 (2016-07-22)
 
 * Documentation: Fix url regex.
 * Chat: Darken xxl cards.
 
-### Version 2.9.18 (7/22/2016)
+### Version 2.9.18 (2016-07-22)
 
 * Documentation: Lots of tweaks & use regex to target url.
 
-### Version 2.9.17 (7/22/2016)
+### Version 2.9.17 (2016-07-22)
 
 * Documentation: add split side panel styling.
 
-### Version 2.9.16 (7/18/2016)
+### Version 2.9.16 (2016-07-18)
 
 * Documentation: beta site moved to SO; tweak styles.
 
-### Version 2.9.15 (6/30/2016)
+### Version 2.9.15 (2016-06-30)
 
 * Adjust pt & ru SO logo dimensions. Fixes [issue #28](https://github.com/StylishThemes/StackOverflow-Dark/issues/28).
 
-### Version 2.9.14 (6/13/2016)
+### Version 2.9.14 (2016-06-13)
 
 * Use the official name of Stack Overflow and Stack Exchange. See [pull #27](https://github.com/StylishThemes/StackOverflow-Dark/pull/27); thanks [@PeterMortensen](https://github.com/PeterMortensen)!
 * Question deleted while viewing - fix notification style.
 
-### Version 2.9.13 (5/23/2016)
+### Version 2.9.13 (2016-05-23)
 
 * Tweak tabs & tags autocomplete. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.9.12 (5/6/2016)
+### Version 2.9.12 (2016-05-06)
 
 * Review: Add missing styles to first-posts/stats page. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 * Tabs:
   * Fix padding.
   * Darken current tab indicator.
 
-### Version 2.9.11 (4/26/2016)
+### Version 2.9.11 (2016-04-26)
 
 * Global: Fix domain regex - breaking all sites :(
 
-### Version 2.9.10 (4/26/2016)
+### Version 2.9.10 (2016-04-26)
 
 * Add es & meta.es stackoverflow sites & logos.
 * Logos: optimize svg files.
 
-### Version 2.9.9 (4/26/2016)
+### Version 2.9.9 (2016-04-26)
 
 * Add pt & ja meta stackoverflow logos.
 * Meta.ru: fix domain name.
 
-### Version 2.9.8 (4/26/2016)
+### Version 2.9.8 (2016-04-26)
 
 * Tags:
   * Fix moderator tag specificity.
@@ -249,7 +249,7 @@
   * Remove border from non-required tags.
 * Add ru.meta.stackoverflow.com. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.9.7 (4/20/2016)
+### Version 2.9.7 (2016-04-20)
 
 * Make header & footer partially opaque.
 * Global:
@@ -258,75 +258,75 @@
   * Define spoiler link colors globally.
 * Remove `@mention` style. Fixes [issue #26](https://github.com/StylishThemes/StackOverflow-Dark/issues/26).
 
-### Version 2.9.6 (4/15/2016)
+### Version 2.9.6 (2016-04-15)
 
 * Global: Add a default code text color.
 
-### Version 2.9.5 (4/14/2016)
+### Version 2.9.5 (2016-04-14)
 
 * Docs-beta: more tweaks.
 * Themes: remove prettyprint border & reformat.
 
-### Version 2.9.4 (4/13/2016)
+### Version 2.9.4 (2016-04-13)
 
 * Add support for docs-beta.stackexchange.com.
 * Reformat: switch from 1 to 2 space indention.
 
-### Version 2.9.3 (4/1/2016)
+### Version 2.9.3 (2016-04-01)
 
 * Themes: Fix Doxy color.
 * Chat bubble: Add style. Fixes [issue #24](https://github.com/StylishThemes/StackOverflow-Dark/issues/24).
 
-### Version 2.9.2 (2/9/2016)
+### Version 2.9.2 (2016-02-09)
 
 * Fix markdown diff style.
 
-### Version 2.9.1 (1/18/2016)
+### Version 2.9.1 (2016-01-18)
 
 * English.Stackexchange: Remove background image from asker card. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.9.0 (1/13/2016)
+### Version 2.9.0 (2016-01-13)
 
 * Themes: normalize line-height. Remove font-size & border-radius. Fixes [issue #22](https://github.com/StylishThemes/StackOverflow-Dark/issues/22).
 * Fix new tab dropdown styling. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.8.12 (1/1/2016)
+### Version 2.8.12 (2016-01-01)
 
 * Add askubuntu to `@-moz-document`.
 * Add styles for new tabs. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.8.11 (12/15/2015)
+### Version 2.8.11 (2015-12-15)
 
 * Clean up CodeReview backgrounds. Fixes [issue #20](https://github.com/StylishThemes/StackOverflow-Dark/issues/20).
 * Add askubuntu.com support. Fixes [issue #19](https://github.com/StylishThemes/StackOverflow-Dark/issues/19).
 * Give side bar ads a transparent background.
 
-### Version 2.8.10 (10/18/2015)
+### Version 2.8.10 (2015-10-18)
 
 * Remove "Love this site?" background. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.8.9 (10/12/2015)
+### Version 2.8.9 (12015-10-12)
 
 * StackExchange: darken newsletters & blog containers. See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14).
 
-### Version 2.8.8 (10/2/2015)
+### Version 2.8.8 (2015-10-02)
 
 * Grunt: fix replacing of visited-color. See [issue #18](https://github.com/StylishThemes/StackOverflow-Dark/issues/18).
 * Chat-Stackoverflow: fix logo.
 
-### Version 2.8.7 (10/1/2015)
+### Version 2.8.7 (2015-10-01)
 
 * Update Meta Stackoverflow logo.
 * Prevent Stackoverflow logo from overriding meta, chat, ja, pt & ru logos.
 * Meta Stackoverflow: fix featured box links.
 * Visited hyperlink color modification. See [issue #18](https://github.com/StylishThemes/StackOverflow-Dark/issues/18).
 
-### Version 2.8.6 (10/1/2015)
+### Version 2.8.6 (2015-10-01)
 
 * Activity: darken new priviledge card.
 * Graphic Design: remove white background from profile page. Fixes [issue #17](https://github.com/StylishThemes/StackOverflow-Dark/issues/17).
 
-### Version 2.8.5 (8/5/2015)
+### Version 2.8.5 (2015-08-05)
 
 * Fix tags page input focus color.
 * Make question header & footer background transparent.
@@ -353,19 +353,19 @@
   * Unix/Linux
   * Wordpress
 
-### Version 2.8.4 (8/3/2015)
+### Version 2.8.4 (2015-08-03)
 
 * Add section to darken images using css filters. Fixes [issue #15](https://github.com/StylishThemes/StackOverflow-Dark/issues/15).
 * StackExchange login page: Darken panels & fix logo. Fixes [issue #16](https://github.com/StylishThemes/StackOverflow-Dark/issues/16).
 * Rearrange sections & move site logos to bottom.
 
-### Version 2.8.3 (8/2/2015)
+### Version 2.8.3 (2015-08-02)
 
 * Logo tweaks:
   * Stop header logo background image repeat.
   * Add updated stackoverflow logo & remove background-size contain.
 
-### Version 2.8.2 (8/2/2015)
+### Version 2.8.2 (2015-08-02)
 
 * Moved screenshots into subfolder; add wiki subfolder.
 * Optimize images/svg.
@@ -376,11 +376,11 @@
   * Inverted header images for academia, dba, electronics & tex stackexchange sites.
   * See [issue #14](https://github.com/StylishThemes/StackOverflow-Dark/issues/14) for an updated list.
 
-### Version 2.8.1 (8/1/2015)
+### Version 2.8.1 (2015-08-01)
 
 * Fix `@-moz-document regexp` not using double escaping
 
-### Version 2.8.0 (8/1/2015)
+### Version 2.8.0 (2015-08-01)
 
 * Move `selogos` & `secss` folders into a `resource` folder.
 * Add modified site logos for serverfault, stackapps, stackexchange & superuser.
@@ -395,55 +395,55 @@
   * Choose a syntax highlighting theme (see readme for a list). Fixes [issue #13](https://github.com/StylishThemes/StackOverflow-Dark/issues/13)
   * Choose a default code font.
 
-### Version 2.7.3 (5/21/2015)
+### Version 2.7.3 (2015-05-21)
 
 * Change accepted answer code block background color. Thanks [tophf](https://github.com/tophf)!
 
-### Version 2.7.2 (5/18/2015)
+### Version 2.7.2 (2015-05-18)
 
 * Add styling to prev/next question arrows.
 
-### Version 2.7.1 (4/19/2015)
+### Version 2.7.1 (2015-04-19)
 
 * More color tweaks for new template.
 * Updates to chat.
 
-### Version 2.7.0 (4/18/2015)
+### Version 2.7.0 (2015-04-18)
 
 * Lots of updates - StackOverflow changed their template.
 
-### Version 2.6.2 (2/26/2015)
+### Version 2.6.2 (2015-02-26)
 
 * Search results: fix style of answer votes.
 * Hide annoying "Answer similar questions" banner.
 
-### Version 2.6.1 (1/16/2015)
+### Version 2.6.1 (2015-01-16)
 
 * Add StackOverflow meta svg source logo.
 * Make unread inbox & announcement messages more obvious.
 
-### Version 2.6.0 (1/15/2015)
+### Version 2.6.0 (2015-01-15)
 
 * Lots of updates - StackOverflow changed their template.
 
-### Version 2.5.8 (12/30/2014)
+### Version 2.5.8 (2014-12-30)
 
 * Fix footer styling.
 * Fix tab styling.
 * Review: darken panels.
 
-### Version 2.5.7 (10/2/2014)
+### Version 2.5.7 (2014-10-02)
 
 * Fix broken links after renaming repository from "Stackoverflow-Dark" to "StackOverflow-Dark" (capital "O").
 * Accepted answer green styling matches again.
 
-### Version 2.5.6 (9/14/2014)
+### Version 2.5.6 (2014-09-14)
 
 * Darker & consistent greens
 * Add meta Stackoverflow logo
 * Various tweaks (sorry, didn't keep track)
 
-### Version 2.5.5 (4/30/2014)
+### Version 2.5.5 (2014-04-30)
 
 * Restructure the layout and add more obvious comment titles
 * Add support for chat subdomain
@@ -457,22 +457,22 @@
   * Added style to tag suggestion popup
   * Fixes [issue #4](https://github.com/StylishThemes/Stackoverflow-Dark/issues/4)
 
-### Version 2.5.4 (4/27/2014)
+### Version 2.5.4 (2014-04-27)
 
 * Make dark red content readable on a dark background. Thanks [kelunik](https://github.com/kelunik)!
 
-### Version 2.5.3 (4/25/2014)
+### Version 2.5.3 (2014-04-25)
 
 * Change to url-prefix, otherwise it stops working in Chrome.
 
-### Version 2.5.2 (4/25/2014)
+### Version 2.5.2 (2014-04-25)
 
 * Change target url to ignore stackoverflow subdomains.
 * Change background option to allow chosing "no background image" when installing from userstyles.
 * Add a base highlight color.
 * Various other fixes that weren't tracked.
 
-### Verison 2.5.1 (1/22/2014)
+### Verison 2.5.1 (2014-01-22)
 
 * Add better contrast to tags &amp; top info panel
 * Fix editing preview
@@ -481,7 +481,7 @@
 * Badges: make easier to differentiate (text color matches badge)
 * Fix revision page styling
 
-### Version 2.5 (1/13/2014)
+### Version 2.5 (2014-01-13)
 
 * Reorganized the main CSS file
 * Fix question review styles
@@ -490,7 +490,7 @@
   * Reduced the size of the main logo, then added it as an encoded base 64 image
   * Reduced the size of the editor icons
 
-### Version 2.4 (1/9/2014)
+### Version 2.4 (2014-01-09)
 
 * Add background image option
 * Fix text colors of answered questions
@@ -498,30 +498,30 @@
 * Other miscellaneous fixes
 * Cleanup code
 
-### Version 2.3.3 (12/11/2013)
+### Version 2.3.3 (2013-12-11)
 
 * Correct editor button background color
 * Unread messages are now styled
 
-### Version 2.3.2 (12/9/2013)
+### Version 2.3.2 (2013-12-09)
 
 * Lots of style updates (sorry I didn't keep track)
 * Moved repo to https://github.com/StylishThemes/Stackoverflow-Dark
 
-### Version 2.3.1 (11/18/2013)
+### Version 2.3.1 (2013-11-18)
 
 * Fix editor buttons (misspelling of url)
 
-### Version 2.3 (11/15/2013)
+### Version 2.3 (2013-11-15)
 
 * Added repo to Github:
 
-### Version 2.2.3 (3/19/2013)
+### Version 2.2.3 (2013-03-19)
 
 * Updated style to make meta.stackoverflow.com content more readable.
 * Added back ads, but at a very low opacity so they aren't too bright.
 
-### Version 2.2 (8/8/2010)
+### Version 2.2 (2010-08-08)
 
 * Started with a base style ["stackoverflow.com - Small UI Improvements"](http://userstyles.org/styles/10675) and made dark
 * Added style to userstyle.org
