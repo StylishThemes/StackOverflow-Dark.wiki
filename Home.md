@@ -1,5 +1,15 @@
 ## Change Log
 
+### Version 2.10.3 (2017-06-14)
+
+* Themes:
+  * Add dark Atelier themes ([source](https://jmblog.github.io/color-themes-for-google-code-prettify/)).
+  * Add monokai. Fixes [issue #71](https://github.com/StylishThemes/StackOverflow-Dark/issues/71) ([source](https://github.com/RaphaelDDL/google-prettify-monokai-theme)).
+  * Added vscode Monaco inspired theme ([source](https://github.com/google/code-prettify/pull/447)).
+* Meta:
+  * Fix `@-moz-document` regexp escaping.
+  * Grunt: fallback to basic syntax style if selected style doesn't exist.
+
 ### Version 2.10.2 (2017-06-07)
 
 * SO:
