@@ -31,6 +31,6 @@
 ### Others
 
 * [Hemisu Dark](https://github.com/noahfrederick/vim-hemisu) (CC BY-NC 3.0)
-* [Monokai](https://github.com/RaphaelDDL/google-prettify-monokai-theme) (Unknown)
+* [Monokai](https://github.com/RaphaelDDL/google-prettify-monokai-theme) (MIT)
 * [Vibrant Ink](http://alternateidea.com/blog/articles/2006/1/3/textmate-vibrant-ink-theme-and-prototype-bundle) (MIT?)
 * [VSCode Monaco](https://github.com/google/code-prettify/pull/447) (Unknown)
