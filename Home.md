@@ -1,5 +1,11 @@
 ## Change Log
 
+### Version 2.10.4 (2017-06-27)
+
+* SO:
+  * Add `code` selector to font setting. See [issue #73](https://github.com/StylishThemes/StackOverflow-Dark/issues/73).
+  * Style job recommendations panel.
+
 ### Version 2.10.3 (2017-06-14)
 
 * Themes:
