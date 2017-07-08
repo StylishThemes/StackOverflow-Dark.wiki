@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.10.6 (2017-07-08)
+
+* SO: Remove progress bar edges. Fixes [issue #74](https://github.com/StylishThemes/StackOverflow-Dark/issues/74).
+
 ### Version 2.10.5 (2017-06-29)
 
 * SO: update new style for reputation panels & progress bars. Fixes [issue #74](https://github.com/StylishThemes/StackOverflow-Dark/issues/74).
