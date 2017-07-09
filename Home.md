@@ -1,5 +1,16 @@
 ## Change Log
 
+### Version 2.10.9 (2017-07-09)
+
+* Add Grunt watch task.
+* Update before and after images.
+* Make preview link relative in the README.
+* SO:
+  * Fix blocky progress bar corners. Fixes [issue #74](https://github.com/StylishThemes/StackOverflow-Dark/issues/74).
+  * Fix tab bottom borders for selected tabs and when hovering.
+  * Fix non-selected subtabs having bottom borders.
+  * Fix badge tracking selection popup being white.
+
 ### Version 2.10.6 &ndash; 2.10.8 (2017-07-08)
 
 * SO:
