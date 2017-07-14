@@ -58,7 +58,7 @@
   * Start using ISO 8601 format. Fixes [issue #68](https://github.com/StylishThemes/StackOverflow-Dark/issues/68).
   * Remove grunt watch method. Fixes [issue #69](https://github.com/StylishThemes/StackOverflow-Dark/issues/69).
 
-### Version 2.10.0 - 2.10.1 (2017-06-05)
+### Version 2.10.0 &ndash; 2.10.1 (2017-06-05)
 
 * SO:
   * visited tags retain white text. Fixes [issue #57](https://github.com/StylishThemes/StackOverflow-Dark/issues/57).
@@ -105,7 +105,7 @@
   * Fix version lables on editing-help page. Fixes [issue #55](https://github.com/StylishThemes/StackOverflow-Dark/issues/55).
   * More background flash on TOC select. Fixes [issue #56](https://github.com/StylishThemes/StackOverflow-Dark/issues/56).
 
-### Version 2.9.48 - 2.9.50 (2017-06-03)
+### Version 2.9.48 &ndash; 2.9.50 (2017-06-03)
 
 * SO:
   * Style goal tracking tooltip. Fixes [issue #47](https://github.com/StylishThemes/StackOverflow-Dark/issues/47).
@@ -132,7 +132,7 @@
 
 * SO: Darken code snippet popup.
 
-### Version 2.9.42 - 2.9.43 (2017-03-12)
+### Version 2.9.42 &ndash; 2.9.43 (2017-03-12)
 
 * Global:
   * Fix editor icons.
@@ -141,7 +141,7 @@
 * SO:
   * Change header icon. Fixes [issue #45](https://github.com/StylishThemes/StackOverflow-Dark/issues/45).
 
-### Version 2.9.39 - 2.9.41 (2017-02-14)
+### Version 2.9.39 &ndash; 2.9.41 (2017-02-14)
 
 * Global: Change default background to match GitHub-Dark. Fixes [issue #42](https://github.com/StylishThemes/StackOverflow-Dark/issues/42).
 * SO:
@@ -258,7 +258,7 @@
 ### Version 2.9.14 (2016-06-13)
 
 * Use the official name of Stack Overflow and Stack Exchange. See [pull #27](https://github.com/StylishThemes/StackOverflow-Dark/pull/27); thanks [@PeterMortensen](https://github.com/PeterMortensen)!
-* Question deleted while viewing - fix notification style.
+* Question deleted while viewing &ndash; fix notification style.
 
 ### Version 2.9.13 (2016-05-23)
 
@@ -273,7 +273,7 @@
 
 ### Version 2.9.11 (2016-04-26)
 
-* Global: Fix domain regex - breaking all sites :(
+* Global: Fix domain regex &ndash; breaking all sites :(
 
 ### Version 2.9.10 (2016-04-26)
 
@@ -454,7 +454,7 @@
 
 ### Version 2.7.0 (2015-04-18)
 
-* Lots of updates - StackOverflow changed their template.
+* Lots of updates &ndash; StackOverflow changed their template.
 
 ### Version 2.6.2 (2015-02-26)
 
@@ -468,7 +468,7 @@
 
 ### Version 2.6.0 (2015-01-15)
 
-* Lots of updates - StackOverflow changed their template.
+* Lots of updates &ndash; StackOverflow changed their template.
 
 ### Version 2.5.8 (2014-12-30)
 
