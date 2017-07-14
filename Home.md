@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.10.10 (2017-07-14)
+
+* SO: Remove code snippet result iframe background color. See [issue #75](https://github.com/StylishThemes/StackOverflow-Dark/issues/75).
+* Meta: update authors.
+
 ### Version 2.10.9 (2017-07-09)
 
 * Add Grunt watch task.
