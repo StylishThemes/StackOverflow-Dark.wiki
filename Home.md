@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.10.11 (2017-07-21)
+
+* SO: Fix jobs page styling.
+
 ### Version 2.10.10 (2017-07-14)
 
 * SO: Remove code snippet result iframe background color. See [issue #75](https://github.com/StylishThemes/StackOverflow-Dark/issues/75).
