@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.10.15 (2017-09-09)
+
+* Fix badges.
+* Style warning & error messages. Fixes [issue #82](https://github.com/StylishThemes/StackOverflow-Dark/issues/82).
+
 ### Version 2.10.14 (2017-08-27)
 
 * SE: Style MathJax context menu. Fixes [issue #81](https://github.com/StylishThemes/StackOverflow-Dark/issues/81).
