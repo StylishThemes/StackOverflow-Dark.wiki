@@ -1,5 +1,11 @@
 ## Change Log
 
+### Version 2.10.16 (2017-09-15)
+
+* SO:
+  * Darken signup screen. Fixes [issue #83](https://github.com/StylishThemes/StackOverflow-Dark/issues/83).
+  * Fix google button.
+
 ### Version 2.10.15 (2017-09-09)
 
 * Fix badges.
