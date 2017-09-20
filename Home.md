@@ -1,5 +1,11 @@
 ## Change Log
 
+### Version 2.10.17 (2017-09-20)
+
+* SO:
+  * Fix topbar hover and focus.
+  * Fix pager size hover.
+
 ### Version 2.10.16 (2017-09-15)
 
 * SO:
