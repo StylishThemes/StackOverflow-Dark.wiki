@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.10.19 (2017-09-23)
+
+* Global: Brighten RSS feed. Fixes [issue #87](https://github.com/StylishThemes/StackOverflow-Dark/issues/87).
+
 ### Version 2.10.18 (2017-09-22)
 
 * SO:
