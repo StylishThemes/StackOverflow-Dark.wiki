@@ -1,5 +1,9 @@
 ## Change Log
 
+### Version 2.10.22 (2017-10-07)
+
+* SO: Fix intellitab borders.
+
 ### Version 2.10.21 (2017-10-06)
 
 * Global: Fix "per page" text on questions page having a border.
