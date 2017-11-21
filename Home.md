@@ -1,5 +1,10 @@
 ## Change Log
 
+### Version 2.10.25 (2017-11-21)
+
+* SO sites: Fix logo selector. See [issue #94](https://github.com/StylishThemes/StackOverflow-Dark/issues/94).
+* Meta: Fix config & lint issues.
+
 ### Version 2.10.24 (2017-11-20)
 
 * Search Result: Darken components. Fixes [issue #97](https://github.com/StylishThemes/StackOverflow-Dark/issues/97).
