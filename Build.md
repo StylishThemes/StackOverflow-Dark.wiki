@@ -1,3 +1,5 @@
+# **This feature is no longer available**
+
 ## Build a Custom Theme
 
 ### Getting Started
