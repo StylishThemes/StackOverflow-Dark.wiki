@@ -1,3 +1,7 @@
+# **This change log is no longer being updated**
+
+Please refer to the [commit list](https://github.com/StylishThemes/StackOverflow-Dark/commits/master) to check the changes.
+
 ## Change Log
 
 ### Version 2.10.25 (2017-11-21)
