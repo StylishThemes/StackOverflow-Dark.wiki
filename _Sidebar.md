@@ -3,11 +3,6 @@
 * [[Installation|Install]]
 * [[Alternatives]]
 
--- Customizing
-
-* [[Using the Build Script|Build]]
-* [[Manual Editing|Editing]]
-
 --- Info
 
 * [[Syntax Highlighting Theme Sources|Themes]]
