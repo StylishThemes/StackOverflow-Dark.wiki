@@ -1,5 +1,7 @@
 ## Theme sources
 
+:warning: No longer applies to new Stack Overflow/Exchange sites since style version 5.0.0
+
 ### [Google Prettify](https://github.com/google/code-prettify)
 
 * Desert (Apache)
